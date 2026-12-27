@@ -16,13 +16,6 @@
 </p>
 
 <p align="center">
-  <b>Gostou?</b> Considere apoiar! Pretendo trazer novidades e melhorias.<br />
-  (Mentira, é pra comprar petisco, ração e brinquedinhos, hehehehe!)<br />
-  <sub><b>Did you like it?</b> Consider supporting! I plan to bring news and improvements.<br />
-  (Just kidding, it is for treats, food and toys, hehehehe!)</sub>
-</p>
-
-<p align="center">
   <a href="https://potisy.pages.dev/#support"><img src="assets/button-support.webp" width="200" alt="Dar petisco · Give a treat" /></a>
 </p>
 
