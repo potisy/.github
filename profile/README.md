@@ -8,21 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://potisy.pages.dev/"><img src="assets/button-site.webp" width="200" alt="Visite o site · Visit the website" /></a>
+  <a href="https://potisy.pages.dev/#apps"><img src="assets/button-projects.webp" width="380" alt="Confira os projetos · See the projects" /></a>
 </p>
-
-<table align="center">
-  <tr>
-    <td align="center" width="33%"><a href="https://potisy.pages.dev/potisyref/"><img src="assets/potisyref.webp" alt="Potisyref" /></a></td>
-    <td align="center" width="33%"><a href="https://potisy.pages.dev/potisysfx/"><img src="assets/potisysfx.webp" alt="Potisysfx" /></a></td>
-    <td align="center" width="33%"><a href="https://potisy.pages.dev/#apps"><img src="assets/potisyidle.webp" alt="Potisyidle" /></a></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top">Seu mural de referências, organizado do seu jeito!<br /><sub>Your reference board, organized your way!</sub></td>
-    <td align="center" valign="top">Sua biblioteca de sons organizada. Combine áudios, reproduza e salve!<br /><sub>Your sound library, organized. Combine audio, play it and save it!</sub></td>
-    <td align="center" valign="top">Várias contas do mesmo jogo em uma única janela.<br /><sub>Several accounts of the same game in a single window.</sub></td>
-  </tr>
-</table>
 
 <p align="center">
   <a href="https://potisy.pages.dev/#crew"><img src="assets/crew.webp" width="840" alt="Quadro de funcionários: Farby, Poppy, Noah, Diana, Lis, Luna, Gato, Princesa, Alemão, Kitty, Vitória e Tetê" /></a>
