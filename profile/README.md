@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://potisy.pages.dev/"><img src="assets/banner.webp" width="840" alt="Potisy" /></a>
+  <a href="https://potisy.com/"><img src="assets/banner.webp" width="840" alt="Potisy" /></a>
 </p>
 
 <p align="center">
@@ -19,18 +19,18 @@
 </p>
 
 <p align="center">
-  <a href="https://potisy.pages.dev/#apps"><img src="assets/button-projects.webp" width="380" alt="Confira os projetos · See the projects" /></a>
+  <a href="https://potisy.com/#apps"><img src="assets/button-projects.webp" width="380" alt="Confira os projetos · See the projects" /></a>
 </p>
 
 <p align="center">
-  <a href="https://potisy.pages.dev/#crew"><img src="assets/crew.webp" width="840" alt="Quadro de funcionários: Farby, Poppy, Noah, Diana, Lis, Luna, Gato, Princesa, Alemão, Kitty, Vitória e Tetê" /></a>
+  <a href="https://potisy.com/#crew"><img src="assets/crew.webp" width="840" alt="Quadro de funcionários: Farby, Poppy, Noah, Diana, Lis, Luna, Gato, Princesa, Alemão, Kitty, Vitória e Tetê" /></a>
 </p>
 
 <p align="center">
-  <a href="https://potisy.pages.dev/#support"><img src="assets/button-support.webp" width="200" alt="Dar petisco · Give a treat" /></a>
+  <a href="https://potisy.com/#support"><img src="assets/button-support.webp" width="200" alt="Dar petisco · Give a treat" /></a>
 </p>
 
 <p align="center">
   <sub>As artes e fotos não são de uso livre. · The art and photos are not free to use.<br />
-  <a href="https://potisy.pages.dev/terms/">Termos de uso · Terms of use</a></sub>
+  <a href="https://potisy.com/terms/">Termos de uso · Terms of use</a></sub>
 </p>
