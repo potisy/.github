@@ -3,31 +3,33 @@
 </p>
 
 <p align="center">
-  Os programas foram projetados com base em minhas experiências individuais, nas quais notei que faltavam funcionalidades ou usabilidade em alguns aplicativos.
+  <b>Programas gratuitos para Windows, desenvolvidos com atenção e cuidado.</b><br />
+  <sub>Free programs for Windows, developed with attention and care.</sub>
 </p>
 
 <p align="center">
-  Unindo o advento da tecnologia ao meu conhecimento de mais de 15 anos na área, resolvi explorar, criar e compartilhar, tudo com atenção e cuidado. Obrigada pela visita e espero que gostem! Se houver dúvidas ou sugestões, por favor, entrem em contato!
+  <a href="https://potisy.com/potisyref/"><img src="assets/potisyref-wordmark.webp" height="56" alt="Potisyref" /></a><br />
+  Organizador de referências visuais<br />
+  <sub>Visual reference organizer</sub>
 </p>
 
 <p align="center">
-  <sub>The programs were designed from my own experiences, in which I noticed that some apps lacked features or usability.</sub>
+  <a href="https://potisy.com/potisysfx/"><img src="assets/potisysfx-wordmark.webp" height="56" alt="Potisysfx" /></a><br />
+  Biblioteca de sons e editor de mixagem<br />
+  <sub>Sound library and mixing editor</sub>
 </p>
 
 <p align="center">
-  <sub>Combining the advent of technology with my more than 15 years of knowledge in the field, I decided to explore, create and share, all with attention and care. Thank you for visiting, and I hope you like them! If you have any questions or suggestions, please get in touch!</sub>
+  <a href="https://potisy.com/potisyidle/"><img src="assets/potisyidle-wordmark.webp" height="56" alt="Potisyidle" /></a><br />
+  Várias contas do mesmo jogo em uma única janela<br />
+  <sub>Several accounts of the same game in a single window</sub>
 </p>
 
 <p align="center">
-  <a href="https://potisy.com/#apps"><img src="assets/button-projects.webp" width="380" alt="Confira os projetos · See the projects" /></a>
-</p>
-
-<p align="center">
-  <a href="https://potisy.com/#crew"><img src="assets/crew.webp" width="840" alt="Quadro de funcionários: Farby, Poppy, Noah, Diana, Lis, Luna, Gato, Princesa, Alemão, Kitty, Vitória e Tetê" /></a>
-</p>
-
-<p align="center">
-  <a href="https://potisy.com/#support"><img src="assets/button-support.webp" width="200" alt="Dar petisco · Give a treat" /></a>
+  <a href="https://potisy.com/">Site oficial · Official website</a> &nbsp;&nbsp;
+  <a href="https://potisy.com/blog/">Blog</a> &nbsp;&nbsp;
+  <a href="https://potisy.com/faq/">FAQ</a> &nbsp;&nbsp;
+  <a href="https://potisy.com/contact/">Contato · Contact</a>
 </p>
 
 <p align="center">
