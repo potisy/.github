@@ -3,11 +3,6 @@
 </p>
 
 <p align="center">
-  <b>Desenvolvidos com atenção e cuidado.</b><br />
-  <sub>Developed with attention and care.</sub>
-</p>
-
-<p align="center">
   <a href="https://potisy.com/potisyref/"><img src="assets/potisyref-wordmark.webp" height="56" alt="Potisyref" /></a><br />
   Organizador de referências visuais<br />
   <sub>Visual reference organizer</sub>
