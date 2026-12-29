@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <b>Programas gratuitos para Windows, desenvolvidos com atenção e cuidado.</b><br />
-  <sub>Free programs for Windows, developed with attention and care.</sub>
+  <b>Desenvolvidos com atenção e cuidado.</b><br />
+  <sub>Developed with attention and care.</sub>
 </p>
 
 <p align="center">
